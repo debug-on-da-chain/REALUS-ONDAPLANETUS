@@ -1,0 +1,21 @@
+/* ────────────────────── */
+
+body {font-family:"Microsoft JhengHei", sans-serif;}
+
+h1#app-title{font-size:2rem; margin-left:.5rem;}
+form#vault-form {
+  margin-top:2rem;
+  font-family:inherit;
+}
+button#vault-btn {
+  background:#ffb44f;
+  border:none; 
+  border-radius:3px;
+  outline:none;
+  font-weight:normal;
+  font-size:1.3rem;
+  padding:.4rem .6rem;
+  box-shadow:inset .15rem .12rem #000;
+}
+
+iframe {margin-top:2rem;}
